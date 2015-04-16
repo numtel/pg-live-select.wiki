@@ -22,8 +22,11 @@ Case name | Description
 ----------|----------------
 `static` | Default case, perform steady load of `INSERT` and `UPDATE` operations
 `static.manual` | Same as `static` except with manually specified triggers
+`static.simple` | Same as `static` except without any joins
 `spikes` | Perform spiking load operations
-`spikes.manual` | Same as `static` except with manually specified triggers
+`spikes.manual` | Same as `spikes` except with manually specified triggers
+`spikes.simple` | Same as `spikes` except without any joins
+`interactive` | Perform test like `static` but with instant graph results. Type integer and press enter to change the operation rate.
 `baseline` | No operation, control case
 `common.getClient` | Obtain and release client from connection pool
 `common.getQueryDetails` | Obtain details of query that matches `static` case
