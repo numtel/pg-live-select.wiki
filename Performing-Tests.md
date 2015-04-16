@@ -16,7 +16,7 @@ Other cases are available: (Use the `--case=<case name>` command line option)
 
 Change parameters in the case file in the `test/load/cases/` directory.
 
-> Unless otherwise noted, load tests which use `LiveSQL.select()` operate with automatic triggers. (i.e. no manual triggers specified)
+### End to end cases
 
 Case name | Description
 ----------|----------------
@@ -28,6 +28,11 @@ Case name | Description
 `spikes.simple` | Same as `spikes` except without any joins
 `interactive` | Perform test like `static` but with instant graph results. Type integer and press enter to change the operation rate.
 `baseline` | No operation, control case
+
+### Unit test cases
+
+Case name | Description
+----------|----------------
 `common.getClient` | Obtain and release client from connection pool
 `common.getQueryDetails` | Obtain details of query that matches `static` case
 `common.tableTriggers` | Create and drop triggers/functions on a table
